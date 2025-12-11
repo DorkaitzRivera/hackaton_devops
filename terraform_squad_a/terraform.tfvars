@@ -1,0 +1,5 @@
+project_id = "squad-a1"
+region    = "europe-southwest1"
+backend_service_url = "https://backend-252035779416.europe-southwest1.run.app"
+frontend_image_name = "gcr.io/cloudrun/hello"
+sa = "hackaton-sa@squad-a1.iam.gserviceaccount.com"
